@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "good morning", "good evening", "salam", "assalamualaikum"],
+      "responses": ["Hello! How can I help you today?", "Hi there! Ask me about admissions, fees, or courses.", "Salaam! How can I assist you today?"],
+      "language": "en"
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "take care", "khuda hafiz"],
+      "responses": ["Goodbye! Feel free to ask more later.", "Take care and best of luck!", "Khuda hafiz!"],
+      "language": "en"
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thx", "shukriya"],
+      "responses": ["You're welcome!", "Happy to help.", "Shukriya! If you have another question, ask away."],
+      "language": "en"
+    },
+    {
+      "tag": "admission",
+      "patterns": ["admission", "apply", "entrance", "how to join", "admit", "دخیلہ"],
+      "responses": ["Admission is open for the current semester. You can apply online with your transcripts and national ID.", "To join, submit the admission form and pay the registration fee. We will contact you with the next steps.", "Admission process starts with filling the application form and sending required documents."],
+      "language": "en"
+    },
+    {
+      "tag": "fees",
+      "patterns": ["fees", "tuition", "cost", "price", "charge", "فیس"],
+      "responses": ["Our fees depend on the program. For exact details, please check the fee schedule or ask about a specific course.", "The tuition structure varies by program. Contact our admissions office for the latest fee details.", "Fees are affordable and include support services. Ask about a specific department for a precise amount."],
+      "language": "en"
+    },
+    {
+      "tag": "courses",
+      "patterns": ["courses", "programs", "subjects", "bs cs", "bsc", "computer science"],
+      "responses": ["We offer programs in AI, computer science, software engineering, and business management.", "Our key programs include Computer Science, Data Science, and AI engineering.", "You can explore both undergraduate and diploma-level courses depending on your interest."],
+      "language": "en"
+    },
+    {
+      "tag": "location",
+      "patterns": ["location", "address", "where are you", "campus", "college location"],
+      "responses": ["We are located in the heart of the city with easy transit access.", "Our campus is in the central district, close to major bus and metro lines.", "Visit us on weekdays for a guided campus tour."],
+      "language": "en"
+    },
+    {
+      "tag": "medicine",
+      "patterns": ["medicine", "medical", "doctor", "symptoms", "health advice", "medication", "pain", "clinic", "pharmacy"],
+      "responses": ["I can help with general medical guidance, but for any serious issue, please contact a licensed doctor.", "For common symptoms, I recommend checking with a healthcare professional or visiting the campus health clinic.", "This assistant can guide you on basic medical questions, but always consult a doctor for prescriptions and serious conditions."],
+      "language": "en"
+    },
+    {
+      "tag": "library",
+      "patterns": ["library", "book", "books", "borrow", "available books", "search book", "library hours", "study materials"],
+      "responses": ["You can search our library catalog for books, borrow titles, and check due dates.", "The library has textbooks, journals, and study guides. Ask me about available subjects or borrowing rules.", "Visit the library desk or ask here for book availability and loan policies."],
+      "language": "en"
+    },
+    {
+      "tag": "urdu_medicine",
+      "patterns": ["دوائی", "ڈاکٹر", "صحت", "بیماری", "دوائیں"],
+      "responses": ["میں آپ کو صحت سے متعلق عمومی معلومات فراہم کر سکتا ہوں، لیکن سنگین مسئلے کے لیے ڈاکٹر سے رابطہ کریں۔", "اگر آپ کو علامات ہیں تو براہ کرم پہلے صحت کے ماہر سے مشورہ کریں۔"],
+      "language": "ur"
+    },
+    {
+      "tag": "urdu_library",
+      "patterns": ["کتاب", "لائبریری", "کتابیں", "ادھار", "کورس میٹریل"],
+      "responses": ["لائبریری میں کتابیں اور تحقیقی مواد دستیاب ہیں۔ براہ کرم مخصوص موضوع پوچھیں۔", "آپ کتابیں ادھار لے سکتے ہیں یا لائبریری سے دستیاب موضوعات کے بارے میں پوچھ سکتے ہیں۔"],
+      "language": "ur"
+    },
+    {
+      "tag": "urdu_greeting",
+      "patterns": ["اسلام علیکم", "ہیلو", "آداب", "سلام"],
+      "responses": ["وعلیکم السلام! آپ کیسے ہیں؟", "السلام علیکم! میں آپ کی کیسے مدد کر سکتا ہوں؟"],
+      "language": "ur"
+    },
+    {
+      "tag": "urdu_fees",
+      "patterns": ["فیس", "کتنی فیس", "قیمت"],
+      "responses": ["فیس پروگرام کے مطابق مختلف ہوتی ہے۔ مزید معلومات کے لیے براہ کرم ہمارے داخلہ دفتر سے رابطہ کریں۔", "فیس کا ڈھانچہ مخصوص کورس پر منحصر ہے۔ ہم آپ کو تفصیلات فراہم کر سکتے ہیں۔"],
+      "language": "ur"
+    },
+    {
+      "tag": "urdu_admission",
+      "patterns": ["داخلہ", "اپلائی", "داخلہ کیسے"],
+      "responses": ["داخلہ کے لیے فارم بھریں اور ضروری دستاویزات جمع کروائیں۔", "آپ آن لائن فارم بھر کر داخلہ کے عمل کا آغاز کر سکتے ہیں۔"],
+      "language": "ur"
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["I am sorry, I didn't understand that. Can you try rephrasing?", "I'm not sure about that yet. Please ask a different question."],
+      "language": "en"
+    }
+  ]
+}

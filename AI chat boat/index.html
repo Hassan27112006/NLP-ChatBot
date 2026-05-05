@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Chat Boat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-icon">🤖</div>
+          <div>
+            <h1>AI Chat Boat</h1>
+            <p>University chatbot demo</p>
+          </div>
+        </div>
+        <div class="sidebar-text">
+          <h2>Tips</h2>
+          <p>Ask about admissions, fees, courses, medical advice, library books, or greetings.</p>
+          <p>Try English or simple Urdu phrases.</p>
+        </div>
+      </aside>
+
+      <main class="chat-panel">
+        <header class="chat-header">
+          <div>
+            <p class="chat-title">Campus Assistant</p>
+            <span class="chat-status">Online</span>
+          </div>
+        </header>
+
+        <section class="chat-window" id="chatWindow">
+          <div class="chat-start">
+            <span>Start a conversation with the bot.</span>
+          </div>
+        </section>
+
+        <div class="input-area">
+          <button class="icon-button" aria-label="Microphone">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 1v11"></path>
+              <path d="M8 5a4 4 0 0 0 8 0"></path>
+              <path d="M19 11a7 7 0 0 1-14 0"></path>
+              <path d="M5 11v2a7 7 0 0 0 14 0v-2"></path>
+              <path d="M8 19h8"></path>
+            </svg>
+          </button>
+          <input
+            type="text"
+            id="messageInput"
+            placeholder="Type your message..."
+            autocomplete="off"
+          />
+          <button id="sendButton" class="send-button">Send</button>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
